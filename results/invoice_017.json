@@ -1,0 +1,81 @@
+{
+  "invoice_number": "INV-2026-00017",
+  "invoice_date": "2026-06-17",
+  "country_of_dispatch": "US",
+  "country_of_destination": "DE",
+  "exporter": {
+    "name": "Great Lakes Instruments Inc.",
+    "eori": null,
+    "street": "900 Harbor Dr",
+    "postcode": "60601",
+    "city": "Chicago",
+    "country": "US"
+  },
+  "importer": {
+    "name": "Rheinblick Logistik GmbH",
+    "eori": "DE987654321098765",
+    "street": "Hafenweg 22",
+    "postcode": "50668",
+    "city": "Köln",
+    "country": "DE"
+  },
+  "total_amount_invoiced": 39106.96,
+  "total_gross_mass": 2206.77,
+  "total_net_mass": 2067.72,
+  "currency": "EUR",
+  "delivery_terms": "DDP",
+  "items": [
+    {
+      "commodity_code": "8482100000",
+      "description": "Ball bearings",
+      "item_net_mass": 555.89,
+      "item_number": 1,
+      "item_amount": 6053.95,
+      "packaging": {
+        "package_type": "PX",
+        "number_of_packages": 4,
+        "shipping_marks": ""
+      },
+      "country_of_origin": "VN"
+    },
+    {
+      "commodity_code": "8473302000",
+      "description": "Parts for computers, keyboards",
+      "item_net_mass": 524.09,
+      "item_number": 2,
+      "item_amount": 13111.38,
+      "packaging": {
+        "package_type": "BX",
+        "number_of_packages": 5,
+        "shipping_marks": ""
+      },
+      "country_of_origin": "US"
+    },
+    {
+      "commodity_code": "8204110000",
+      "description": "Hand tools, spanners, non-adjustable",
+      "item_net_mass": 428.5,
+      "item_number": 3,
+      "item_amount": 18028.56,
+      "packaging": {
+        "package_type": "CT",
+        "number_of_packages": 8,
+        "shipping_marks": ""
+      },
+      "country_of_origin": "US"
+    },
+    {
+      "commodity_code": "8471300000",
+      "description": "Portable laptop computers 14 inch",
+      "item_net_mass": 559.24,
+      "item_number": 4,
+      "item_amount": 1913.07,
+      "packaging": {
+        "package_type": "CT",
+        "number_of_packages": 2,
+        "shipping_marks": ""
+      },
+      "country_of_origin": "US"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "invoice_number": "INV-2026-00002",
+  "invoice_date": "2026-06-24",
+  "country_of_dispatch": "VN",
+  "country_of_destination": "DE",
+  "exporter": {
+    "name": "Saigon Textile Works JSC",
+    "eori": null,
+    "street": "45 Ben Nghe St",
+    "postcode": "700000",
+    "city": "Ho Chi Minh City",
+    "country": "VN"
+  },
+  "importer": {
+    "name": "Nordwerk Handels GmbH",
+    "eori": "DE123456789012345",
+    "street": "Industriestr. 5",
+    "postcode": "70565",
+    "city": "Stuttgart",
+    "country": "DE"
+  },
+  "total_amount_invoiced": 33465.95,
+  "total_gross_mass": 1628.25,
+  "total_net_mass": 1435.87,
+  "currency": "USD",
+  "delivery_terms": "FCA",
+  "items": [
+    {
+      "commodity_code": "8471300000",
+      "description": "Portable laptop computers 14 inch",
+      "item_net_mass": 763.51,
+      "item_number": 1,
+      "item_amount": 12094.33,
+      "packaging": {
+        "package_type": "PX",
+        "number_of_packages": 2,
+        "shipping_marks": ""
+      },
+      "country_of_origin": "VN"
+    },
+    {
+      "commodity_code": "8467210000",
+      "description": "Electric drills, hand-held",
+      "item_net_mass": 75.53,
+      "item_number": 2,
+      "item_amount": 5898.91,
+      "packaging": {
+        "package_type": "PK",
+        "number_of_packages": 8,
+        "shipping_marks": ""
+      },
+      "country_of_origin": "US"
+    },
+    {
+      "commodity_code": "8473302000",
+      "description": "Parts for computers, keyboards",
+      "item_net_mass": 596.83,
+      "item_number": 3,
+      "item_amount": 15472.71,
+      "packaging": {
+        "package_type": "PX",
+        "number_of_packages": 10,
+        "shipping_marks": ""
+      },
+      "country_of_origin": "VN"
+    }
+  ]
+}

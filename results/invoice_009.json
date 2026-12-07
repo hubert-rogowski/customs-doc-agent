@@ -1,0 +1,55 @@
+{
+  "invoice_number": "INV-2026-00009",
+  "invoice_date": "2026-05-02",
+  "country_of_dispatch": "US",
+  "country_of_destination": "DE",
+  "exporter": {
+    "name": "Great Lakes Instruments Inc.",
+    "eori": null,
+    "street": "900 Harbor Dr",
+    "postcode": "60601",
+    "city": "Chicago",
+    "country": "US"
+  },
+  "importer": {
+    "name": "Nordwerk Handels GmbH",
+    "eori": "DE123456789012345",
+    "street": "Industriestr. 5",
+    "postcode": "70565",
+    "city": "Stuttgart",
+    "country": "DE"
+  },
+  "total_amount_invoiced": 21557.51,
+  "total_gross_mass": 334.55,
+  "total_net_mass": 317.78,
+  "currency": "USD",
+  "delivery_terms": "FCA",
+  "items": [
+    {
+      "commodity_code": "6109100000",
+      "description": "Cotton T-shirts, knitted, men's",
+      "item_net_mass": 57.48,
+      "item_number": 1,
+      "item_amount": 7610.51,
+      "packaging": {
+        "package_type": "BX",
+        "number_of_packages": 8,
+        "shipping_marks": ""
+      },
+      "country_of_origin": "US"
+    },
+    {
+      "commodity_code": "8467210000",
+      "description": "Electric drills, hand-held",
+      "item_net_mass": 260.3,
+      "item_number": 2,
+      "item_amount": 13947.0,
+      "packaging": {
+        "package_type": "BX",
+        "number_of_packages": 5,
+        "shipping_marks": "NW-0009/1-5"
+      },
+      "country_of_origin": "US"
+    }
+  ]
+}

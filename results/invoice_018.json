@@ -1,0 +1,94 @@
+{
+  "invoice_number": "INV-2026-00018",
+  "invoice_date": "2026-09-01",
+  "country_of_dispatch": "CN",
+  "country_of_destination": "DE",
+  "exporter": {
+    "name": "Ningbo Harbor Tools Manufacturing Co.",
+    "eori": null,
+    "street": "12 Gangwan Ave",
+    "postcode": "315000",
+    "city": "Ningbo",
+    "country": "CN"
+  },
+  "importer": {
+    "name": "Nordwerk Handels GmbH",
+    "eori": "DE123456789012345",
+    "street": "Industriestr. 5",
+    "postcode": "70565",
+    "city": "Stuttgart",
+    "country": "DE"
+  },
+  "total_amount_invoiced": 56491.47,
+  "total_gross_mass": 2480.38,
+  "total_net_mass": 2279.44,
+  "currency": "USD",
+  "delivery_terms": "DAP",
+  "items": [
+    {
+      "commodity_code": "8467210000",
+      "description": "Electric drills, hand-held",
+      "item_net_mass": 447.47,
+      "item_number": 1,
+      "item_amount": 4917.49,
+      "packaging": {
+        "package_type": "PX",
+        "number_of_packages": 10,
+        "shipping_marks": ""
+      },
+      "country_of_origin": "CN"
+    },
+    {
+      "commodity_code": "8507600000",
+      "description": "Lithium-ion battery packs 48V 20Ah for e-bikes",
+      "item_net_mass": 724.68,
+      "item_number": 2,
+      "item_amount": 13933.44,
+      "packaging": {
+        "package_type": "BX",
+        "number_of_packages": 2,
+        "shipping_marks": "NW-0018/1-2"
+      },
+      "country_of_origin": "CN"
+    },
+    {
+      "commodity_code": "6109100000",
+      "description": "Cotton T-shirts, knitted, men's",
+      "item_net_mass": 413.53,
+      "item_number": 3,
+      "item_amount": 16038.26,
+      "packaging": {
+        "package_type": "PK",
+        "number_of_packages": 1,
+        "shipping_marks": ""
+      },
+      "country_of_origin": "CN"
+    },
+    {
+      "commodity_code": "8204110000",
+      "description": "Hand tools, spanners, non-adjustable",
+      "item_net_mass": 456.78,
+      "item_number": 4,
+      "item_amount": 16619.85,
+      "packaging": {
+        "package_type": "BX",
+        "number_of_packages": 8,
+        "shipping_marks": ""
+      },
+      "country_of_origin": "CN"
+    },
+    {
+      "commodity_code": "8473302000",
+      "description": "Parts for computers, keyboards",
+      "item_net_mass": 236.98,
+      "item_number": 5,
+      "item_amount": 4982.43,
+      "packaging": {
+        "package_type": "PK",
+        "number_of_packages": 3,
+        "shipping_marks": "NW-0018/1-3"
+      },
+      "country_of_origin": "CN"
+    }
+  ]
+}

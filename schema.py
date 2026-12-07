@@ -23,7 +23,7 @@ class GoodsItem(BaseModel):
     packaging: Packaging
     country_of_origin:str
 
-class CustomsDeclaration(BaseModel):
+class InvoiceExtraction(BaseModel):
     invoice_number:str
     invoice_date:date
     country_of_dispatch:str
@@ -35,9 +35,10 @@ class CustomsDeclaration(BaseModel):
     total_net_mass:float
     currency:str
     delivery_terms:str
-    exchange_rate:float
     items:list[GoodsItem]
-    
+
+class CustomsDeclaration(InvoiceExtraction):
+    exchange_rate: float
 
 declaration=CustomsDeclaration(
     invoice_number="INV-2026-0001",

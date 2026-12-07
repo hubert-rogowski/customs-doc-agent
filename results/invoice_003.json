@@ -1,0 +1,68 @@
+{
+  "invoice_number": "INV-2026-00003",
+  "invoice_date": "2026-11-22",
+  "country_of_dispatch": "TR",
+  "country_of_destination": "DE",
+  "exporter": {
+    "name": "Anatolia Machine Parts A.S.",
+    "eori": null,
+    "street": "Organize Sanayi 3. Cad. 17",
+    "postcode": "16140",
+    "city": "Bursa",
+    "country": "TR"
+  },
+  "importer": {
+    "name": "Rheinblick Logistik GmbH",
+    "eori": "DE987654321098765",
+    "street": "Hafenweg 22",
+    "postcode": "50668",
+    "city": "Köln",
+    "country": "DE"
+  },
+  "total_amount_invoiced": 21955.87,
+  "total_gross_mass": 1244.17,
+  "total_net_mass": 1171.39,
+  "currency": "EUR",
+  "delivery_terms": "CIF",
+  "items": [
+    {
+      "commodity_code": "8471300000",
+      "description": "Portable laptop computers 14 inch",
+      "item_net_mass": 616.78,
+      "item_number": 1,
+      "item_amount": 1474.48,
+      "packaging": {
+        "package_type": "CT",
+        "number_of_packages": 4,
+        "shipping_marks": ""
+      },
+      "country_of_origin": "TR"
+    },
+    {
+      "commodity_code": "8473302000",
+      "description": "Parts for computers, keyboards",
+      "item_net_mass": 344.61,
+      "item_number": 2,
+      "item_amount": 19790.99,
+      "packaging": {
+        "package_type": "CT",
+        "number_of_packages": 9,
+        "shipping_marks": "NW-0003/1-9"
+      },
+      "country_of_origin": "TR"
+    },
+    {
+      "commodity_code": "8482100000",
+      "description": "Ball bearings",
+      "item_net_mass": 210.0,
+      "item_number": 3,
+      "item_amount": 690.4,
+      "packaging": {
+        "package_type": "PK",
+        "number_of_packages": 6,
+        "shipping_marks": "NW-0003/1-6"
+      },
+      "country_of_origin": "TR"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "invoice_number": "INV-2026-00004",
+  "invoice_date": "2026-04-19",
+  "country_of_dispatch": "CN",
+  "country_of_destination": "DE",
+  "exporter": {
+    "name": "Ningbo Harbor Tools Manufacturing Co.",
+    "eori": null,
+    "street": "12 Gangwan Ave",
+    "postcode": "315000",
+    "city": "Ningbo",
+    "country": "CN"
+  },
+  "importer": {
+    "name": "Elbtal Technik AG",
+    "eori": "DE555000111222333",
+    "street": "Am Kanal 9",
+    "postcode": "01067",
+    "city": "Dresden",
+    "country": "DE"
+  },
+  "total_amount_invoiced": 49880.44,
+  "total_gross_mass": 1968.79,
+  "total_net_mass": 1763.38,
+  "currency": "EUR",
+  "delivery_terms": "DDP",
+  "items": [
+    {
+      "commodity_code": "6109100000",
+      "description": "Cotton T-shirts, knitted, men's",
+      "item_net_mass": 487.38,
+      "item_number": 1,
+      "item_amount": 14952.93,
+      "packaging": {
+        "package_type": "BX",
+        "number_of_packages": 5,
+        "shipping_marks": ""
+      },
+      "country_of_origin": "CN"
+    },
+    {
+      "commodity_code": "8482100000",
+      "description": "Ball bearings",
+      "item_net_mass": 897.8,
+      "item_number": 2,
+      "item_amount": 10215.05,
+      "packaging": {
+        "package_type": "PX",
+        "number_of_packages": 10,
+        "shipping_marks": ""
+      },
+      "country_of_origin": "CN"
+    },
+    {
+      "commodity_code": "8467210000",
+      "description": "Electric drills, hand-held",
+      "item_net_mass": 148.18,
+      "item_number": 3,
+      "item_amount": 13625.6,
+      "packaging": {
+        "package_type": "PX",
+        "number_of_packages": 1,
+        "shipping_marks": "NW-0004/1-1"
+      },
+      "country_of_origin": "CN"
+    },
+    {
+      "commodity_code": "8471300000",
+      "description": "Portable laptop computers 14 inch",
+      "item_net_mass": 230.02,
+      "item_number": 4,
+      "item_amount": 11086.86,
+      "packaging": {
+        "package_type": "PX",
+        "number_of_packages": 7,
+        "shipping_marks": ""
+      },
+      "country_of_origin": "IN"
+    }
+  ]
+}

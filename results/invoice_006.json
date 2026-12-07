@@ -1,0 +1,55 @@
+{
+  "invoice_number": "INV-2026-00006",
+  "invoice_date": "2026-06-07",
+  "country_of_dispatch": "CN",
+  "country_of_destination": "DE",
+  "exporter": {
+    "name": "Shenzhen Brightway Electronics Co., Ltd.",
+    "eori": null,
+    "street": "88 Keji Rd",
+    "postcode": "518057",
+    "city": "Shenzhen",
+    "country": "CN"
+  },
+  "importer": {
+    "name": "Nordwerk Handels GmbH",
+    "eori": "DE123456789012345",
+    "street": "Industriestr. 5",
+    "postcode": "70565",
+    "city": "Stuttgart",
+    "country": "DE"
+  },
+  "total_amount_invoiced": 18885.83,
+  "total_gross_mass": 778.7,
+  "total_net_mass": 682.19,
+  "currency": "EUR",
+  "delivery_terms": "FCA",
+  "items": [
+    {
+      "commodity_code": "8507600000",
+      "description": "Lithium-ion battery packs 48V 20Ah for e-bikes",
+      "item_net_mass": 439.96,
+      "item_number": 1,
+      "item_amount": 1430.79,
+      "packaging": {
+        "package_type": "CT",
+        "number_of_packages": 10,
+        "shipping_marks": "NW-0006/1-10"
+      },
+      "country_of_origin": "CN"
+    },
+    {
+      "commodity_code": "8471300000",
+      "description": "Portable laptop computers 14 inch",
+      "item_net_mass": 242.23,
+      "item_number": 2,
+      "item_amount": 17455.04,
+      "packaging": {
+        "package_type": "BX",
+        "number_of_packages": 3,
+        "shipping_marks": ""
+      },
+      "country_of_origin": "VN"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "invoice_number": "INV-2026-00010",
+  "invoice_date": "2026-01-30",
+  "country_of_dispatch": "CN",
+  "country_of_destination": "DE",
+  "exporter": {
+    "name": "Ningbo Harbor Tools Manufacturing Co.",
+    "eori": null,
+    "street": "12 Gangwan Ave",
+    "postcode": "315000",
+    "city": "Ningbo",
+    "country": "CN"
+  },
+  "importer": {
+    "name": "Nordwerk Handels GmbH",
+    "eori": "DE123456789012345",
+    "street": "Industriestr. 5",
+    "postcode": "70565",
+    "city": "Stuttgart",
+    "country": "DE"
+  },
+  "total_amount_invoiced": 19217.54,
+  "total_gross_mass": 151.48,
+  "total_net_mass": 145.9,
+  "currency": "USD",
+  "delivery_terms": "FCA",
+  "items": [
+    {
+      "commodity_code": "8204110000",
+      "description": "Hand tools, spanners, non-adjustable",
+      "item_net_mass": 145.9,
+      "item_number": 1,
+      "item_amount": 19217.54,
+      "packaging": {
+        "package_type": "PX",
+        "number_of_packages": 8,
+        "shipping_marks": ""
+      },
+      "country_of_origin": "CN"
+    }
+  ]
+}

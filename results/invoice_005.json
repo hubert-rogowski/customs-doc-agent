@@ -1,0 +1,68 @@
+{
+  "invoice_number": "INV-2026-00005",
+  "invoice_date": "2026-02-27",
+  "country_of_dispatch": "US",
+  "country_of_destination": "DE",
+  "exporter": {
+    "name": "Great Lakes Instruments Inc.",
+    "eori": null,
+    "street": "900 Harbor Dr",
+    "postcode": "60601",
+    "city": "Chicago",
+    "country": "US"
+  },
+  "importer": {
+    "name": "Rheinblick Logistik GmbH",
+    "eori": "DE987654321098765",
+    "street": "Hafenweg 22",
+    "postcode": "50668",
+    "city": "Köln",
+    "country": "DE"
+  },
+  "total_amount_invoiced": 41286.29,
+  "total_gross_mass": 1465.7,
+  "total_net_mass": 1371.22,
+  "currency": "EUR",
+  "delivery_terms": "DAP",
+  "items": [
+    {
+      "commodity_code": "6109100000",
+      "description": "Cotton T-shirts, knitted, men's",
+      "item_net_mass": 240.73,
+      "item_number": 1,
+      "item_amount": 10036.69,
+      "packaging": {
+        "package_type": "CT",
+        "number_of_packages": 1,
+        "shipping_marks": "NW-0005/1-1"
+      },
+      "country_of_origin": "US"
+    },
+    {
+      "commodity_code": "8471300000",
+      "description": "Portable laptop computers 14 inch",
+      "item_net_mass": 272.11,
+      "item_number": 2,
+      "item_amount": 12797.04,
+      "packaging": {
+        "package_type": "CT",
+        "number_of_packages": 9,
+        "shipping_marks": "NW-0005/1-9"
+      },
+      "country_of_origin": "US"
+    },
+    {
+      "commodity_code": "8467210000",
+      "description": "Electric drills, hand-held",
+      "item_net_mass": 858.38,
+      "item_number": 3,
+      "item_amount": 18452.56,
+      "packaging": {
+        "package_type": "PX",
+        "number_of_packages": 3,
+        "shipping_marks": ""
+      },
+      "country_of_origin": "US"
+    }
+  ]
+}

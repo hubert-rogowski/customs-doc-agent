@@ -1,0 +1,55 @@
+{
+  "invoice_number": "INV-2026-00011",
+  "invoice_date": "2026-10-19",
+  "country_of_dispatch": "CN",
+  "country_of_destination": "DE",
+  "exporter": {
+    "name": "Shenzhen Brightway Electronics Co., Ltd.",
+    "eori": null,
+    "street": "88 Keji Rd",
+    "postcode": "518057",
+    "city": "Shenzhen",
+    "country": "CN"
+  },
+  "importer": {
+    "name": "Elbtal Technik AG",
+    "eori": "DE555000111222333",
+    "street": "Am Kanal 9",
+    "postcode": "01067",
+    "city": "Dresden",
+    "country": "DE"
+  },
+  "total_amount_invoiced": 13140.54,
+  "total_gross_mass": 822.43,
+  "total_net_mass": 770.11,
+  "currency": "USD",
+  "delivery_terms": "CIF",
+  "items": [
+    {
+      "commodity_code": "8204110000",
+      "description": "Hand tools, spanners, non-adjustable",
+      "item_net_mass": 527.39,
+      "item_number": 1,
+      "item_amount": 10479.52,
+      "packaging": {
+        "package_type": "PK",
+        "number_of_packages": 1,
+        "shipping_marks": ""
+      },
+      "country_of_origin": "CN"
+    },
+    {
+      "commodity_code": "8467210000",
+      "description": "Electric drills, hand-held",
+      "item_net_mass": 242.72,
+      "item_number": 2,
+      "item_amount": 2661.02,
+      "packaging": {
+        "package_type": "PK",
+        "number_of_packages": 4,
+        "shipping_marks": ""
+      },
+      "country_of_origin": "CN"
+    }
+  ]
+}

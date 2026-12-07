@@ -1,0 +1,68 @@
+{
+  "invoice_number": "INV-2026-00007",
+  "invoice_date": "2026-07-24",
+  "country_of_dispatch": "CN",
+  "country_of_destination": "DE",
+  "exporter": {
+    "name": "Ningbo Harbor Tools Manufacturing Co.",
+    "eori": null,
+    "street": "12 Gangwan Ave",
+    "postcode": "315000",
+    "city": "Ningbo",
+    "country": "CN"
+  },
+  "importer": {
+    "name": "Elbtal Technik AG",
+    "eori": "DE555000111222333",
+    "street": "Am Kanal 9",
+    "postcode": "01067",
+    "city": "Dresden",
+    "country": "DE"
+  },
+  "total_amount_invoiced": 40021.58,
+  "total_gross_mass": 756.76,
+  "total_net_mass": 673.18,
+  "currency": "EUR",
+  "delivery_terms": "FCA",
+  "items": [
+    {
+      "commodity_code": "6109100000",
+      "description": "Cotton T-shirts, knitted, men's",
+      "item_net_mass": 23.83,
+      "item_number": 1,
+      "item_amount": 11100.73,
+      "packaging": {
+        "package_type": "CT",
+        "number_of_packages": 2,
+        "shipping_marks": ""
+      },
+      "country_of_origin": "CN"
+    },
+    {
+      "commodity_code": "8204110000",
+      "description": "Hand tools, spanners, non-adjustable",
+      "item_net_mass": 209.9,
+      "item_number": 2,
+      "item_amount": 18113.13,
+      "packaging": {
+        "package_type": "PK",
+        "number_of_packages": 1,
+        "shipping_marks": ""
+      },
+      "country_of_origin": "CN"
+    },
+    {
+      "commodity_code": "8467210000",
+      "description": "Electric drills, hand-held",
+      "item_net_mass": 439.45,
+      "item_number": 3,
+      "item_amount": 10807.72,
+      "packaging": {
+        "package_type": "BX",
+        "number_of_packages": 2,
+        "shipping_marks": ""
+      },
+      "country_of_origin": "CN"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "invoice_number": "INV-2026-00008",
+  "invoice_date": "2026-08-09",
+  "country_of_dispatch": "TR",
+  "country_of_destination": "DE",
+  "exporter": {
+    "name": "Anatolia Machine Parts A.S.",
+    "eori": null,
+    "street": "Organize Sanayi 3. Cad. 17",
+    "postcode": "16140",
+    "city": "Bursa",
+    "country": "TR"
+  },
+  "importer": {
+    "name": "Nordwerk Handels GmbH",
+    "eori": "DE123456789012345",
+    "street": "Industriestr. 5",
+    "postcode": "70565",
+    "city": "Stuttgart",
+    "country": "DE"
+  },
+  "total_amount_invoiced": 35414.99,
+  "total_gross_mass": 1017.26,
+  "total_net_mass": 917.89,
+  "currency": "USD",
+  "delivery_terms": "EXW",
+  "items": [
+    {
+      "commodity_code": "6109100000",
+      "description": "Cotton T-shirts, knitted, men's",
+      "item_net_mass": 59.25,
+      "item_number": 1,
+      "item_amount": 14577.86,
+      "packaging": {
+        "package_type": "PX",
+        "number_of_packages": 1,
+        "shipping_marks": ""
+      },
+      "country_of_origin": "CN"
+    },
+    {
+      "commodity_code": "8467210000",
+      "description": "Electric drills, hand-held",
+      "item_net_mass": 130.46,
+      "item_number": 2,
+      "item_amount": 3710.59,
+      "packaging": {
+        "package_type": "BX",
+        "number_of_packages": 4,
+        "shipping_marks": ""
+      },
+      "country_of_origin": "TR"
+    },
+    {
+      "commodity_code": "8482100000",
+      "description": "Ball bearings",
+      "item_net_mass": 728.18,
+      "item_number": 3,
+      "item_amount": 17126.54,
+      "packaging": {
+        "package_type": "PX",
+        "number_of_packages": 4,
+        "shipping_marks": "NW-0008/1-4"
+      },
+      "country_of_origin": "TR"
+    }
+  ]
+}

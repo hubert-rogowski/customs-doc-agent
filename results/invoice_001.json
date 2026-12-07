@@ -1,0 +1,55 @@
+{
+  "invoice_number": "INV-2026-00001",
+  "invoice_date": "2026-05-06",
+  "country_of_dispatch": "CN",
+  "country_of_destination": "DE",
+  "exporter": {
+    "name": "Shenzhen Brightway Electronics Co., Ltd.",
+    "eori": null,
+    "street": "88 Keji Rd",
+    "postcode": "518057",
+    "city": "Shenzhen",
+    "country": "CN"
+  },
+  "importer": {
+    "name": "Nordwerk Handels GmbH",
+    "eori": "DE123456789012345",
+    "street": "Industriestr. 5",
+    "postcode": "70565",
+    "city": "Stuttgart",
+    "country": "DE"
+  },
+  "total_amount_invoiced": 12484.15,
+  "total_gross_mass": 120.92,
+  "total_net_mass": 111.56,
+  "currency": "EUR",
+  "delivery_terms": "FCA",
+  "items": [
+    {
+      "commodity_code": "8471300000",
+      "description": "Portable laptop computers 14 inch",
+      "item_net_mass": 82.81,
+      "item_number": 1,
+      "item_amount": 8467.34,
+      "packaging": {
+        "package_type": "PX",
+        "number_of_packages": 2,
+        "shipping_marks": ""
+      },
+      "country_of_origin": "CN"
+    },
+    {
+      "commodity_code": "8482100000",
+      "description": "Ball bearings",
+      "item_net_mass": 28.75,
+      "item_number": 2,
+      "item_amount": 4016.81,
+      "packaging": {
+        "package_type": "BX",
+        "number_of_packages": 2,
+        "shipping_marks": ""
+      },
+      "country_of_origin": "CN"
+    }
+  ]
+}

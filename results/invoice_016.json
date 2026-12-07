@@ -1,0 +1,68 @@
+{
+  "invoice_number": "INV-2026-00016",
+  "invoice_date": "2026-06-26",
+  "country_of_dispatch": "VN",
+  "country_of_destination": "DE",
+  "exporter": {
+    "name": "Saigon Textile Works JSC",
+    "eori": null,
+    "street": "45 Ben Nghe St",
+    "postcode": "700000",
+    "city": "Ho Chi Minh City",
+    "country": "VN"
+  },
+  "importer": {
+    "name": "Nordwerk Handels GmbH",
+    "eori": "DE123456789012345",
+    "street": "Industriestr. 5",
+    "postcode": "70565",
+    "city": "Stuttgart",
+    "country": "DE"
+  },
+  "total_amount_invoiced": 42326.75,
+  "total_gross_mass": 1643.95,
+  "total_net_mass": 1444.59,
+  "currency": "USD",
+  "delivery_terms": "DDP",
+  "items": [
+    {
+      "commodity_code": "6109100000",
+      "description": "Cotton T-shirts, knitted, men's",
+      "item_net_mass": 232.98,
+      "item_number": 1,
+      "item_amount": 14190.27,
+      "packaging": {
+        "package_type": "PX",
+        "number_of_packages": 2,
+        "shipping_marks": ""
+      },
+      "country_of_origin": "VN"
+    },
+    {
+      "commodity_code": "8204110000",
+      "description": "Hand tools, spanners, non-adjustable",
+      "item_net_mass": 648.89,
+      "item_number": 2,
+      "item_amount": 14851.9,
+      "packaging": {
+        "package_type": "CT",
+        "number_of_packages": 9,
+        "shipping_marks": "NW-0016/1-9"
+      },
+      "country_of_origin": "VN"
+    },
+    {
+      "commodity_code": "8482100000",
+      "description": "Ball bearings",
+      "item_net_mass": 562.72,
+      "item_number": 3,
+      "item_amount": 13284.58,
+      "packaging": {
+        "package_type": "PX",
+        "number_of_packages": 6,
+        "shipping_marks": ""
+      },
+      "country_of_origin": "TR"
+    }
+  ]
+}

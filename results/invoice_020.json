@@ -1,0 +1,94 @@
+{
+  "invoice_number": "INV-2026-00020",
+  "invoice_date": "2026-08-03",
+  "country_of_dispatch": "VN",
+  "country_of_destination": "DE",
+  "exporter": {
+    "name": "Saigon Textile Works JSC",
+    "eori": null,
+    "street": "45 Ben Nghe St",
+    "postcode": "700000",
+    "city": "Ho Chi Minh City",
+    "country": "VN"
+  },
+  "importer": {
+    "name": "Rheinblick Logistik GmbH",
+    "eori": "DE987654321098765",
+    "street": "Hafenweg 22",
+    "postcode": "50668",
+    "city": "Köln",
+    "country": "DE"
+  },
+  "total_amount_invoiced": 41293.12,
+  "total_gross_mass": 2898.54,
+  "total_net_mass": 2615.97,
+  "currency": "EUR",
+  "delivery_terms": "FCA",
+  "items": [
+    {
+      "commodity_code": "8482100000",
+      "description": "Ball bearings",
+      "item_net_mass": 353.03,
+      "item_number": 1,
+      "item_amount": 13394.03,
+      "packaging": {
+        "package_type": "BX",
+        "number_of_packages": 4,
+        "shipping_marks": ""
+      },
+      "country_of_origin": "VN"
+    },
+    {
+      "commodity_code": "8467210000",
+      "description": "Electric drills, hand-held",
+      "item_net_mass": 483.04,
+      "item_number": 2,
+      "item_amount": 18143.23,
+      "packaging": {
+        "package_type": "PX",
+        "number_of_packages": 3,
+        "shipping_marks": "NW-0020/1-3"
+      },
+      "country_of_origin": "IN"
+    },
+    {
+      "commodity_code": "8204110000",
+      "description": "Hand tools, spanners, non-adjustable",
+      "item_net_mass": 418.22,
+      "item_number": 3,
+      "item_amount": 1053.18,
+      "packaging": {
+        "package_type": "BX",
+        "number_of_packages": 2,
+        "shipping_marks": ""
+      },
+      "country_of_origin": "VN"
+    },
+    {
+      "commodity_code": "8471300000",
+      "description": "Portable laptop computers 14 inch",
+      "item_net_mass": 686.3,
+      "item_number": 4,
+      "item_amount": 7613.57,
+      "packaging": {
+        "package_type": "BX",
+        "number_of_packages": 6,
+        "shipping_marks": ""
+      },
+      "country_of_origin": "VN"
+    },
+    {
+      "commodity_code": "6109100000",
+      "description": "Cotton T-shirts, knitted, men's",
+      "item_net_mass": 675.38,
+      "item_number": 5,
+      "item_amount": 1089.11,
+      "packaging": {
+        "package_type": "PK",
+        "number_of_packages": 5,
+        "shipping_marks": "NW-0020/1-5"
+      },
+      "country_of_origin": "VN"
+    }
+  ]
+}
