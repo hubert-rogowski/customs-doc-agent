@@ -34,7 +34,7 @@
       "packaging": {
         "package_type": "CT",
         "number_of_packages": 7,
-        "shipping_marks": ""
+        "shipping_marks": "."
       },
       "country_of_origin": "US"
     },
@@ -47,7 +47,7 @@
       "packaging": {
         "package_type": "BX",
         "number_of_packages": 5,
-        "shipping_marks": ""
+        "shipping_marks": "."
       },
       "country_of_origin": "US"
     }

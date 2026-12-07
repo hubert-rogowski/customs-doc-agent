@@ -34,7 +34,7 @@
       "packaging": {
         "package_type": "PX",
         "number_of_packages": 2,
-        "shipping_marks": ""
+        "shipping_marks": "."
       },
       "country_of_origin": "VN"
     },
@@ -60,7 +60,7 @@
       "packaging": {
         "package_type": "PX",
         "number_of_packages": 6,
-        "shipping_marks": ""
+        "shipping_marks": "."
       },
       "country_of_origin": "TR"
     }

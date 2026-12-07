@@ -34,7 +34,7 @@
       "packaging": {
         "package_type": "PK",
         "number_of_packages": 4,
-        "shipping_marks": ""
+        "shipping_marks": "."
       },
       "country_of_origin": "TR"
     },
@@ -47,7 +47,7 @@
       "packaging": {
         "package_type": "PK",
         "number_of_packages": 9,
-        "shipping_marks": ""
+        "shipping_marks": "."
       },
       "country_of_origin": "IN"
     }
