@@ -1,4 +1,5 @@
 import random
+from datetime import date, timedelta  # NEW: timedelta added
 from pathlib import Path
 from schema import CustomsDeclaration, GoodsItem, Party, Packaging
 from generator import make_invoice_pdf
@@ -34,6 +35,7 @@ def random_declaration(n: int) -> CustomsDeclaration:
     importer = random.choice(IMPORTERS)
     currency = random.choice(["USD", "EUR"])
     rate = 1.0 if currency == "EUR" else round(random.uniform(1.05, 1.12), 4)
+    invoice_date = date(2026, 1, 1) + timedelta(days=random.randint(0, 364))  # NEW: random day in 2026
 
     items = []
     for i, (desc, code) in enumerate(random.sample(PRODUCTS, k=random.randint(1, 5)), start=1):
@@ -50,7 +52,8 @@ def random_declaration(n: int) -> CustomsDeclaration:
 
     net = round(sum(it.item_net_mass for it in items), 2)
     return CustomsDeclaration(
-        invoice_number=f"INV-2026-{n:05d}", exporter=exporter, importer=importer,
+        invoice_number=f"INV-2026-{n:05d}", invoice_date=invoice_date,  # NEW: date passed in
+        exporter=exporter, importer=importer,
         delivery_terms=random.choice(INCOTERMS), currency=currency, exchange_rate=rate,
         country_of_dispatch=exporter.country, country_of_destination=importer.country,
         total_amount_invoiced=round(sum(it.item_amount for it in items), 2),

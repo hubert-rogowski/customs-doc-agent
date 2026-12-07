@@ -28,6 +28,7 @@ def make_invoice_pdf(decl: CustomsDeclaration, out_path: Path) -> None:
 
     pdf.ln(4)
     line(pdf, f"Invoice no.: {decl.invoice_number}")
+    line(pdf, f"Invoice date: {decl.invoice_date.strftime('%d.%m.%Y')}")
     line(pdf, f"Delivery terms: {decl.delivery_terms}")
     line(pdf, f"Currency: {decl.currency}")
     line(pdf, f"Shipped from {decl.country_of_dispatch} to {decl.country_of_destination}")

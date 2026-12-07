@@ -1,5 +1,6 @@
 from pathlib import Path
 from pydantic import BaseModel
+from datetime import date
 
 class Party(BaseModel):
     name:str
@@ -24,6 +25,7 @@ class GoodsItem(BaseModel):
 
 class CustomsDeclaration(BaseModel):
     invoice_number:str
+    invoice_date:date
     country_of_dispatch:str
     country_of_destination:str
     exporter: Party
@@ -39,6 +41,7 @@ class CustomsDeclaration(BaseModel):
 
 declaration=CustomsDeclaration(
     invoice_number="INV-2026-0001",
+    invoice_date=date(2026, 12, 31),
     country_of_dispatch="CN",
     country_of_destination="DE",
     exporter=Party(
