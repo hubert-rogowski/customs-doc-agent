@@ -1,9 +1,14 @@
 # Python
 .venv/
 __pycache__/
+scout_pdf.py
 
 # Generated files
 *.pdf
 
 # Secrets (OpenAI key comes next week)
 .env
+
+# Data
+output/output/
+output/
