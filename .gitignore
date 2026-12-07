@@ -1,0 +1,9 @@
+# Python
+.venv/
+__pycache__/
+
+# Generated files
+*.pdf
+
+# Secrets (OpenAI key comes next week)
+.env
