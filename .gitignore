@@ -10,5 +10,4 @@ scout_pdf.py
 .env
 
 # Data
-output/output/
 output/
