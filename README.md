@@ -9,8 +9,9 @@ and validates it against a schema based on the EU Customs Data Model
 - [x] Pydantic schema (17 H1 elements: header + goods items)
 - [x] Synthetic invoice generator (JSON → PDF)
 - [x] LLM extraction → validated JSON: **900 / 900 fields correct on 20 invoices**
-- [ ] 5 business checks (required fields, 10-digit commodity code,
-      Incoterm code list, gross ≥ net mass, item sum = total)
+- [x] 6 business checks (required fields, 10-digit commodity code,
+      Incoterm code list, gross ≥ net mass, item sum = total,
+      invoice date plausibility): `checks.py`, tested on 13 cases in `test_cases/`
 
 ## How it works
 1. `generate_batch.py` creates 20 synthetic invoices: `output/invoice_NNN.pdf`

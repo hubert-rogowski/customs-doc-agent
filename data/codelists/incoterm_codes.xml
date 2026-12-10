@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<XML-File xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<!-- The downloaded XML format code-list is not a substitute for any code-list contained in CS/RD2.Code lists in CS/RD2, used by actual customs systems, are defined in their respective IT specifications.  -->
+<!-- The downloaded EUCDM XML code list only reflects the legal requirements. This file is for information purposes only.  -->
+	<row>
+		<eucdmVersionNumber>7.0.2</eucdmVersionNumber>
+		<eucdmReleaseDate>30/09/2026</eucdmReleaseDate>
+		<codelistName>INCOTERM code</codelistName>
+		<codes>CFR</codes>
+		<incotermsCode>CFR (Incoterms 2020)</incotermsCode>
+		<incotermsIccEceMeaning>Cost and freight</incotermsIccEceMeaning>
+		<placeToBeSpecified>Named port of destination</placeToBeSpecified>
+		<codesExplanation>Codes applicable for sea and inland waterway transport: FAS, FOB, CFR, CIF, XXX</codesExplanation>
+	</row>
+	<row>
+		<eucdmVersionNumber>7.0.2</eucdmVersionNumber>
+		<eucdmReleaseDate>30/09/2026</eucdmReleaseDate>
+		<codelistName>INCOTERM code</codelistName>
+		<codes>CIF</codes>
+		<incotermsCode>CIF (Incoterms 2020)</incotermsCode>
+		<incotermsIccEceMeaning>Cost, insurance and freight</incotermsIccEceMeaning>
+		<placeToBeSpecified>Named port of destination</placeToBeSpecified>
+		<codesExplanation>Codes applicable for sea and inland waterway transport: FAS, FOB, CFR, CIF, XXX</codesExplanation>
+	</row>
+	<row>
+		<eucdmVersionNumber>7.0.2</eucdmVersionNumber>
+		<eucdmReleaseDate>30/09/2026</eucdmReleaseDate>
+		<codelistName>INCOTERM code</codelistName>
+		<codes>CIP</codes>
+		<incotermsCode>CIP (Incoterms 2020)</incotermsCode>
+		<incotermsIccEceMeaning>Carriage and insurance paid to</incotermsIccEceMeaning>
+		<placeToBeSpecified>Named place of destination</placeToBeSpecified>
+		<codesExplanation>Codes applicable for all modes of transport: EXW, FCA, CPT, CIP, DAT, DAP, DDP, DPU</codesExplanation>
+	</row>
+	<row>
+		<eucdmVersionNumber>7.0.2</eucdmVersionNumber>
+		<eucdmReleaseDate>30/09/2026</eucdmReleaseDate>
+		<codelistName>INCOTERM code</codelistName>
+		<codes>CPT</codes>
+		<incotermsCode>CPT (Incoterms 2020)</incotermsCode>
+		<incotermsIccEceMeaning>Carriage paid to</incotermsIccEceMeaning>
+		<placeToBeSpecified>Named place of destination</placeToBeSpecified>
+		<codesExplanation>Codes applicable for all modes of transport: EXW, FCA, CPT, CIP, DAT, DAP, DDP, DPU</codesExplanation>
+	</row>
+	<row>
+		<eucdmVersionNumber>7.0.2</eucdmVersionNumber>
+		<eucdmReleaseDate>30/09/2026</eucdmReleaseDate>
+		<codelistName>INCOTERM code</codelistName>
+		<codes>DAP</codes>
+		<incotermsCode>DAP (Incoterms 2020)</incotermsCode>
+		<incotermsIccEceMeaning>Delivered at place</incotermsIccEceMeaning>
+		<placeToBeSpecified>Named place of destination</placeToBeSpecified>
+	</row>
+	<row>
+		<eucdmVersionNumber>7.0.2</eucdmVersionNumber>
+		<eucdmReleaseDate>30/09/2026</eucdmReleaseDate>
+		<codelistName>INCOTERM code</codelistName>
+		<codes>DAT</codes>
+		<incotermsCode>DAT (Incoterms 2010)</incotermsCode>
+		<incotermsIccEceMeaning>Delivered at terminal</incotermsIccEceMeaning>
+		<placeToBeSpecified>Named terminal at port or place of destination</placeToBeSpecified>
+		<codesExplanation>Codes applicable for all modes of transport: EXW, FCA, CPT, CIP, DAT, DAP, DDP, DPU</codesExplanation>
+	</row>
+	<row>
+		<eucdmVersionNumber>7.0.2</eucdmVersionNumber>
+		<eucdmReleaseDate>30/09/2026</eucdmReleaseDate>
+		<codelistName>INCOTERM code</codelistName>
+		<codes>DDP</codes>
+		<incotermsCode>DDP (Incoterms 2020)</incotermsCode>
+		<incotermsIccEceMeaning>Delivered duty paid</incotermsIccEceMeaning>
+		<placeToBeSpecified>Named place of destination</placeToBeSpecified>
+		<codesExplanation>Codes applicable for all modes of transport: EXW, FCA, CPT, CIP, DAT, DAP, DDP, DPU</codesExplanation>
+	</row>
+	<row>
+		<eucdmVersionNumber>7.0.2</eucdmVersionNumber>
+		<eucdmReleaseDate>30/09/2026</eucdmReleaseDate>
+		<codelistName>INCOTERM code</codelistName>
+		<codes>DPU</codes>
+		<incotermsCode>DPU (Incoterms 2020)</incotermsCode>
+		<incotermsIccEceMeaning>Delivered at place unloaded</incotermsIccEceMeaning>
+		<placeToBeSpecified>Named place of destination</placeToBeSpecified>
+		<codesExplanation>Codes applicable for all modes of transport: EXW, FCA, CPT, CIP, DAT, DAP, DDP, DPU</codesExplanation>
+	</row>
+	<row>
+		<eucdmVersionNumber>7.0.2</eucdmVersionNumber>
+		<eucdmReleaseDate>30/09/2026</eucdmReleaseDate>
+		<codelistName>INCOTERM code</codelistName>
+		<codes>EXW</codes>
+		<incotermsCode>EXW (Incoterms 2020)</incotermsCode>
+		<incotermsIccEceMeaning>Ex works</incotermsIccEceMeaning>
+		<placeToBeSpecified>Named place of delivery</placeToBeSpecified>
+		<codesExplanation>Codes applicable for all modes of transport: EXW, FCA, CPT, CIP, DAT, DAP, DDP, DPU</codesExplanation>
+	</row>
+	<row>
+		<eucdmVersionNumber>7.0.2</eucdmVersionNumber>
+		<eucdmReleaseDate>30/09/2026</eucdmReleaseDate>
+		<codelistName>INCOTERM code</codelistName>
+		<codes>FAS</codes>
+		<incotermsCode>FAS (Incoterms 2020)</incotermsCode>
+		<incotermsIccEceMeaning>Free along ship</incotermsIccEceMeaning>
+		<placeToBeSpecified>Named port of shipment</placeToBeSpecified>
+		<codesExplanation>Codes applicable for sea and inland waterway transport: FAS, FOB, CFR, CIF, XXX</codesExplanation>
+	</row>
+	<row>
+		<eucdmVersionNumber>7.0.2</eucdmVersionNumber>
+		<eucdmReleaseDate>30/09/2026</eucdmReleaseDate>
+		<codelistName>INCOTERM code</codelistName>
+		<codes>FCA</codes>
+		<incotermsCode>FCA (Incoterms 2020)</incotermsCode>
+		<incotermsIccEceMeaning>Free carrier</incotermsIccEceMeaning>
+		<placeToBeSpecified>Named place of delivery</placeToBeSpecified>
+		<codesExplanation>Codes applicable for all modes of transport: EXW, FCA, CPT, CIP, DAT, DAP, DDP, DPU</codesExplanation>
+	</row>
+	<row>
+		<eucdmVersionNumber>7.0.2</eucdmVersionNumber>
+		<eucdmReleaseDate>30/09/2026</eucdmReleaseDate>
+		<codelistName>INCOTERM code</codelistName>
+		<codes>FOB</codes>
+		<incotermsCode>FOB (Incoterms 2020)</incotermsCode>
+		<incotermsIccEceMeaning>Free on board</incotermsIccEceMeaning>
+		<placeToBeSpecified>Named port of shipment</placeToBeSpecified>
+		<codesExplanation>Codes applicable for sea and inland waterway transport: FAS, FOB, CFR, CIF, XXX</codesExplanation>
+	</row>
+	<row>
+		<eucdmVersionNumber>7.0.2</eucdmVersionNumber>
+		<eucdmReleaseDate>30/09/2026</eucdmReleaseDate>
+		<codelistName>INCOTERM code</codelistName>
+		<codes>XXX</codes>
+		<incotermsCode>XXX</incotermsCode>
+		<incotermsIccEceMeaning>Delivery terms other than those listed above</incotermsIccEceMeaning>
+		<placeToBeSpecified>Narrative description of delivery terms given in the contract</placeToBeSpecified>
+		<codesExplanation>Codes applicable for sea and inland waterway transport: FAS, FOB, CFR, CIF, XXX</codesExplanation>
+	</row>
+</XML-File>
