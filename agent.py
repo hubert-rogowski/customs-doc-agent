@@ -16,8 +16,8 @@ SYSTEM_PROMPT = (
     "Extract the invoice, then call run_checks with it. If run_checks returns errors, "
     "fix only what the document supports and call it again. "
     "If an error cannot be fixed from the document, call flag_for_review. "
- #   "Never change a value just to pass a check. "
- #   "Only change it if the document shows the corrected value; otherwise flag."
+    "Never change a value just to pass a check. "
+    "Only change it if the document shows the corrected value; otherwise flag."
 )
 MAX_TURNS = 5
 
