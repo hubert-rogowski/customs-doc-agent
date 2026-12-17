@@ -33,8 +33,7 @@
       "item_amount": 1430.79,
       "packaging": {
         "package_type": "CT",
-        "number_of_packages": 10,
-        "shipping_marks": "NW-0006/1-10"
+        "number_of_packages": 10
       },
       "country_of_origin": "CN"
     },
@@ -46,8 +45,7 @@
       "item_amount": 17455.04,
       "packaging": {
         "package_type": "BX",
-        "number_of_packages": 3,
-        "shipping_marks": "."
+        "number_of_packages": 3
       },
       "country_of_origin": "VN"
     }

@@ -13,7 +13,6 @@ class Party(BaseModel):
 class Packaging(BaseModel):
     package_type: str
     number_of_packages: int
-    shipping_marks: str
 class GoodsItem(BaseModel):
     commodity_code:str
     description:str
@@ -74,8 +73,7 @@ declaration=CustomsDeclaration(
                      item_amount=23.12,
                      packaging=Packaging(
                             package_type="PK",
-                            number_of_packages=2,
-                            shipping_marks="."
+                            number_of_packages=2
                      ),
                      country_of_origin="CN"
                      ),
@@ -86,8 +84,7 @@ declaration=CustomsDeclaration(
                      item_amount=100.00,
                      packaging=Packaging(
                             package_type="PK",
-                            number_of_packages=2,
-                            shipping_marks="."
+                            number_of_packages=2
                      ),
                      country_of_origin="CN"
                      )]

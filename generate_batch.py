@@ -40,14 +40,13 @@ def random_declaration(n: int) -> CustomsDeclaration:
     items = []
     for i, (desc, code) in enumerate(random.sample(PRODUCTS, k=random.randint(1, 5)), start=1):
         number = random.randint(1, 10)
-        marks = "." if random.random() < 0.7 else f"NW-{n:04d}/1-{number}"
         origin = exporter.country if random.random() < 0.9 else random.choice(["CN", "VN", "TR", "US", "IN"])
         items.append(GoodsItem(
             item_number=i, description=desc, commodity_code=code, country_of_origin=origin,
             item_net_mass=round(random.uniform(5, 900), 2),
             item_amount=round(random.uniform(50, 20000), 2),
             packaging=Packaging(package_type=random.choice(PACKAGE_TYPES),
-                                number_of_packages=number, shipping_marks=marks),
+                                number_of_packages=number),
         ))
 
     net = round(sum(it.item_net_mass for it in items), 2)

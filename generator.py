@@ -40,11 +40,9 @@ def make_invoice_pdf(decl: CustomsDeclaration, out_path: Path) -> None:
     pdf.set_font("Helvetica", size=10)
     for it in decl.items:
         p = it.packaging
-        # "." is the declarant's placeholder, real invoices just show no marks
-        marks = "" if p.shipping_marks == "." else f", marks {p.shipping_marks}"
         line(pdf, f"{it.item_number} | {it.description} | {it.commodity_code} | "
                   f"{it.country_of_origin} | {it.item_net_mass:.2f} | "
-                  f"{p.number_of_packages} x {p.package_type}{marks} | {it.item_amount:.2f}")
+                  f"{p.number_of_packages} x {p.package_type} | {it.item_amount:.2f}")
 
     pdf.ln(4)
     line(pdf, f"Total amount: {decl.total_amount_invoiced:.2f} {decl.currency}")

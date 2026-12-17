@@ -33,8 +33,7 @@
       "item_amount": 18619.78,
       "packaging": {
         "package_type": "CT",
-        "number_of_packages": 7,
-        "shipping_marks": "."
+        "number_of_packages": 7
       },
       "country_of_origin": "US"
     },
@@ -46,8 +45,7 @@
       "item_amount": 822.56,
       "packaging": {
         "package_type": "BX",
-        "number_of_packages": 5,
-        "shipping_marks": "."
+        "number_of_packages": 5
       },
       "country_of_origin": "US"
     }

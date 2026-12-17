@@ -1,7 +1,7 @@
 from pathlib import Path
 import json
 
-SKIP_FIELDS = {"exchange_rate", "shipping_marks"}
+SKIP_FIELDS = {"exchange_rate"}
 
 def read_json(path):
     with open(path,encoding="utf-8") as json_data:

@@ -33,8 +33,7 @@
       "item_amount": 10479.52,
       "packaging": {
         "package_type": "PK",
-        "number_of_packages": 1,
-        "shipping_marks": "."
+        "number_of_packages": 1
       },
       "country_of_origin": "CN"
     },
@@ -46,8 +45,7 @@
       "item_amount": 2661.02,
       "packaging": {
         "package_type": "PK",
-        "number_of_packages": 4,
-        "shipping_marks": "."
+        "number_of_packages": 4
       },
       "country_of_origin": "CN"
     }

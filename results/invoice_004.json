@@ -33,8 +33,7 @@
       "item_amount": 14952.93,
       "packaging": {
         "package_type": "BX",
-        "number_of_packages": 5,
-        "shipping_marks": "."
+        "number_of_packages": 5
       },
       "country_of_origin": "CN"
     },
@@ -46,8 +45,7 @@
       "item_amount": 10215.05,
       "packaging": {
         "package_type": "PX",
-        "number_of_packages": 10,
-        "shipping_marks": "."
+        "number_of_packages": 10
       },
       "country_of_origin": "CN"
     },
@@ -59,8 +57,7 @@
       "item_amount": 13625.6,
       "packaging": {
         "package_type": "PX",
-        "number_of_packages": 1,
-        "shipping_marks": "NW-0004/1-1"
+        "number_of_packages": 1
       },
       "country_of_origin": "CN"
     },
@@ -72,8 +69,7 @@
       "item_amount": 11086.86,
       "packaging": {
         "package_type": "PX",
-        "number_of_packages": 7,
-        "shipping_marks": "."
+        "number_of_packages": 7
       },
       "country_of_origin": "IN"
     }

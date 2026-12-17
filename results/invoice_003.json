@@ -33,8 +33,7 @@
       "item_amount": 1474.48,
       "packaging": {
         "package_type": "CT",
-        "number_of_packages": 4,
-        "shipping_marks": "."
+        "number_of_packages": 4
       },
       "country_of_origin": "TR"
     },
@@ -46,8 +45,7 @@
       "item_amount": 19790.99,
       "packaging": {
         "package_type": "CT",
-        "number_of_packages": 9,
-        "shipping_marks": "NW-0003/1-9"
+        "number_of_packages": 9
       },
       "country_of_origin": "TR"
     },
@@ -59,8 +57,7 @@
       "item_amount": 690.4,
       "packaging": {
         "package_type": "PK",
-        "number_of_packages": 6,
-        "shipping_marks": "NW-0003/1-6"
+        "number_of_packages": 6
       },
       "country_of_origin": "TR"
     }

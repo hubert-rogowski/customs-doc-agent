@@ -33,8 +33,7 @@
       "item_amount": 7610.51,
       "packaging": {
         "package_type": "BX",
-        "number_of_packages": 8,
-        "shipping_marks": "."
+        "number_of_packages": 8
       },
       "country_of_origin": "US"
     },
@@ -46,8 +45,7 @@
       "item_amount": 13947.0,
       "packaging": {
         "package_type": "BX",
-        "number_of_packages": 5,
-        "shipping_marks": "NW-0009/1-5"
+        "number_of_packages": 5
       },
       "country_of_origin": "US"
     }

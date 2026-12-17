@@ -33,8 +33,7 @@
       "item_amount": 19217.54,
       "packaging": {
         "package_type": "PX",
-        "number_of_packages": 8,
-        "shipping_marks": "."
+        "number_of_packages": 8
       },
       "country_of_origin": "CN"
     }

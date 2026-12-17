@@ -32,10 +32,6 @@ for pdf_path in sorted(Path("output").glob("*.pdf")):
         print(pdf_path.name, "done")
 
     invoice = completion.choices[0].message.parsed
-    for item in invoice.items:
-        if not item.packaging.shipping_marks:
-            item.packaging.shipping_marks = "."
-
     result = invoice.model_dump_json(indent=2)
 
     with open(f"./results/{pdf_path.stem}.json", "w", encoding="utf-8") as result_file:
