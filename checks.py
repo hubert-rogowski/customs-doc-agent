@@ -104,12 +104,26 @@ def check_invoice_date(invoice) -> list[str]:
     
     return []
 
-def run_all_checks(invoice):
+def check_grounded(invoice, document_text)-> list[str]:
+    output=[]
+    for i, item in enumerate(invoice["items"], start=1):
+        code = item.get("commodity_code")
+        if not code: 
+            continue
+        if code not in document_text:
+            output.append(f"items[{i}].commodity_code: '{code}' not found in the document")
+
+    return output
+
+def run_all_checks(invoice, document_text=None):
     output = []
     for check in [check_required_fields, check_commodity_codes, check_incoterm,
                   check_masses, check_amounts, check_invoice_date]:
         output.extend(check(invoice))
+    if document_text is not None:
+        output.extend(check_grounded(invoice, document_text))
     return output
+
 #Test
 if __name__ == "__main__":
     #with open("./results/invoice_001.json",encoding="utf-8") as file:
