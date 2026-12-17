@@ -15,6 +15,7 @@ PARTY_FIELDS = ["name", "street", "postcode", "city", "country"]
 ITEM_FIELDS = ["commodity_code", "description", "item_net_mass", "item_number",
                "item_amount", "packaging", "country_of_origin"]
 PACKAGING_FIELDS = ["package_type", "number_of_packages"]
+MAX_INVOICE_AGE_DAYS = 730
 
 PARTY_OBJECTS=["exporter","importer"]
 
@@ -86,22 +87,20 @@ def check_invoice_date(invoice) -> list[str]:
     date_format = '%Y-%m-%d'
 
     if not date_str:
-        return ["declaration.invoice_date: missing"]
+        return [] #check_required_fields does that
 
     today_date=datetime.date.today()
 
     try:
-        invoice_date=datetime.datetime.strptime(date_str, date_format).date()
+        invoice_date = datetime.datetime.strptime(date_str, date_format).date()
     except ValueError:
         return [f"declaration.invoice_date: '{date_str}' is not in YYYY-MM-DD format"]
 
-    diff=invoice_date-today_date
-    if diff > datetime.timedelta(0):
-        return[f"declaration.invoice_date: '{date_str}' {diff.days} days ahead of time"]
-
-    days_diff=diff.days*-1
-    if  days_diff> 730:
-        return[f"declaration.invoice_date: '{date_str}' is {days_diff} days old (over 2 years)"]
+    age = (today_date - invoice_date).days
+    if age < 0:
+        return[f"declaration.invoice_date: '{date_str}' {-age} days in future"]
+    elif  age > MAX_INVOICE_AGE_DAYS:
+        return[f"declaration.invoice_date: '{date_str}' is {age} days old (over 2 years)"]
     
     return []
 
@@ -122,6 +121,9 @@ if __name__ == "__main__":
     #    #print(load_incoterm_codes("./data/codelists/incoterm_codes.xml"))
     #    print(run_all_checks(content))
     import glob
-    for path in sorted(glob.glob("./test_cases/*.json")):
+    #"./test_cases/*.json"
+    point_loop_in="./results/*.json"
+    for path in sorted(glob.glob(point_loop_in)):
         with open(path, encoding="utf-8") as f:
             print(path, run_all_checks(json.load(f)))
+            #print(run_all_checks(json.load(f)))
